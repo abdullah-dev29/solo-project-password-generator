@@ -1,0 +1,131 @@
+body {
+    margin: 0;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    box-sizing: border-box;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #1C1C1C
+}
+
+.container {
+    border-radius: 10px;
+    width: 450px;
+    height: 350px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    background-color: #ECFDF5;
+}
+
+.top {
+    width: 90%;
+    height: 140px;
+    margin-top: 20px;
+    margin-bottom: 0;
+}
+.top p{
+    margin-top: 1px;
+    margin-bottom: 2px;
+    font-size: 14px;
+}
+
+.mid {
+    width: 90%;
+    height: 45px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.mid button {
+    background-color: #10B981;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    width: 180px;
+    height: 35px;
+    padding: 2px;
+    font-size: 13px;
+    font-weight: 700;
+    margin-right: 45px;
+    transition: all 0.2s ease-in-out;
+}
+
+.mid button:hover {
+    background-color: #0F9A6C;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    width: 180px;
+    height: 35px;
+    padding: 4px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.mid form input {
+    margin-left: 10px;
+    background-color: #4ADF86;
+    color: #1C1C1C;
+    text-align: center;
+    border: none;
+    border-radius: 8px;
+    width: 150px;
+    height: 28px;
+    padding: 2px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.foot {
+    width: 90%;
+    height: 95px;
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+}
+
+.para {
+    border-radius: 4px;
+    width: 40%;
+    height: 35px;
+    background-color: #273549;
+    color: #5DEF92;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+h1 {
+    font-weight: 900;
+    margin-bottom: 0;
+    font-size: 35px;
+
+}
+h2 {
+    color: #4ADF86;
+    font-weight: 900;
+    margin-top: 1px;
+    font-size: 33px;
+    margin-bottom: 0;
+
+}
+
+.message {
+    color: #6B7280;
+}
+
+hr {
+    width: 90%;
+    border: none;
+    border: 1px solid #D5D4D8;
+    margin: 15px 0;
+}
